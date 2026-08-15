@@ -84,3 +84,8 @@ dist/
 # Model binaries
 # =========================
 models/*.pkl
+
+# Model binaries
+artifacts/*.pkl
+artifacts/shap/*.pkl
+models/*.pkl
