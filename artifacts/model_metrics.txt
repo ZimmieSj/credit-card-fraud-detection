@@ -1,0 +1,62 @@
+Best model: Random Forest
+
+Model: Logistic Regression
+Precision: 0.0552
+Recall: 0.9184
+F1-score: 0.1042
+ROC-AUC: 0.9730
+PR-AUC: 0.7298
+Confusion matrix:
+[[55325  1539]
+ [    8    90]]
+Classification report:
+              precision    recall  f1-score   support
+
+           0       1.00      0.97      0.99     56864
+           1       0.06      0.92      0.10        98
+
+    accuracy                           0.97     56962
+   macro avg       0.53      0.95      0.55     56962
+weighted avg       1.00      0.97      0.98     56962
+
+------------------------------------------------------------
+Model: Random Forest
+Precision: 0.9405
+Recall: 0.8061
+F1-score: 0.8681
+ROC-AUC: 0.9616
+PR-AUC: 0.8622
+Confusion matrix:
+[[56859     5]
+ [   19    79]]
+Classification report:
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00     56864
+           1       0.94      0.81      0.87        98
+
+    accuracy                           1.00     56962
+   macro avg       0.97      0.90      0.93     56962
+weighted avg       1.00      1.00      1.00     56962
+
+------------------------------------------------------------
+Model: XGBoost
+Precision: 0.5862
+Recall: 0.8673
+F1-score: 0.6996
+ROC-AUC: 0.9778
+PR-AUC: 0.8572
+Confusion matrix:
+[[56804    60]
+ [   13    85]]
+Classification report:
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00     56864
+           1       0.59      0.87      0.70        98
+
+    accuracy                           1.00     56962
+   macro avg       0.79      0.93      0.85     56962
+weighted avg       1.00      1.00      1.00     56962
+
+------------------------------------------------------------

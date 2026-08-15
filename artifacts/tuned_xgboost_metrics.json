@@ -1,0 +1,20 @@
+{
+    "model": "Tuned XGBoost",
+    "precision": 0.8736842105263158,
+    "recall": 0.8469387755102041,
+    "f1_score": 0.8601036269430051,
+    "roc_auc": 0.9708172309441503,
+    "pr_auc": 0.883428948865425,
+    "cross_validation_pr_auc": 0.8438958451133463,
+    "best_parameters": {
+        "subsample": 0.9,
+        "reg_lambda": 2,
+        "reg_alpha": 0.1,
+        "n_estimators": 200,
+        "min_child_weight": 1,
+        "max_depth": 8,
+        "learning_rate": 0.1,
+        "gamma": 0,
+        "colsample_bytree": 0.8
+    }
+}
